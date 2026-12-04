@@ -97,6 +97,7 @@ int main(void) {
     }
 
     printf("\nOptimal thresholds: T1 = %d, T2 = %d\n", t1, t2);
+    printf("\n");
     printf("Segmented image (0, 127, 255):\n");
     for (int i = 0; i < N; i++) {
         for (int j = 0; j < N; j++) {
@@ -106,6 +107,7 @@ int main(void) {
         }
         printf("\n");
     }
+    printf("\n");
     printf("Otsu fitness = %.2f\n", gf);
     return 0;
 }
